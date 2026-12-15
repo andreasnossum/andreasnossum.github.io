@@ -33,11 +33,14 @@ header {
 
 nav {
     display: flex;
-    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
 }
 
 nav a {
-    font-size: 20px;
+    font-size: 24px;
+    padding: 12px 20px;
     text-decoration: none;
 }
 
