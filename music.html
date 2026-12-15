@@ -1,66 +1,110 @@
+
 <!DOCTYPE html>
-
-<html lang="en">
-
+<html lang="no">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-<title>Music | Jan Roger Øren</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-
+    <title>Musikk | [Navn]</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-
 <header class="site-header">
-    <div class="nav-container">
+    <a href="index.html" class="site-logo">[Navn]</a>
 
-        <a href="index.html" class="site-name">
-            Jan Roger Øren
-        </a>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="music.html" class="active">Music</a>
-            <a href="outreach.html">Outreach</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-    </div>
+    <nav class="main-nav">
+        <a href="index.html">Hjem</a>
+        <a href="music.html" class="active">Musikk</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
 </header>
-
 
 <main>
 
-    <section class="intro">
+    <section class="page-heading">
+        <div class="section-label">Arkiv / 01</div>
+        <h1>Musikk og <em>arbeider.</em></h1>
+        <p>
+            Et utvalg av komposisjoner, innspillinger
+            og andre musikalske prosjekter.
+        </p>
+    </section>
 
-        <div class="content-container">
+    <section class="music-list">
 
-            <p class="eyebrow">Archive</p>
+        <article class="music-item">
+            <div class="music-number">01</div>
 
-            <h2>Music</h2>
+            <div class="music-info">
+                <h2>[Tittel på musikkverk]</h2>
+                <p>Komposisjon · 2025</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
+            </div>
 
-            <p>
-                A collection of Jan Roger Øren's musical works,
-                recordings and projects.
-            </p>
+            <a href="https://www.youtube.com/" target="_blank"
+               rel="noopener noreferrer" class="music-link">
+                Lytt ↗
+            </a>
+        </article>
 
-        </div>
+        <article class="music-item">
+            <div class="music-number">02</div>
 
+            <div class="music-info">
+                <h2>[Tittel på musikkverk]</h2>
+                <p>Innspilling · 2024</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
+            </div>
+
+            <a href="https://www.youtube.com/" target="_blank"
+               rel="noopener noreferrer" class="music-link">
+                Lytt ↗
+            </a>
+        </article>
+
+        <article class="music-item">
+            <div class="music-number">03</div>
+
+            <div class="music-info">
+                <h2>[Tittel på musikkverk]</h2>
+                <p>Komposisjon · 2023</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
+            </div>
+
+            <a href="https://www.youtube.com/" target="_blank"
+               rel="noopener noreferrer" class="music-link">
+                Lytt ↗
+            </a>
+        </article>
+
+    </section>
+
+    <section class="music-note">
+        <p>
+            For spørsmål om noter, innspillinger eller andre arbeider,
+            ta gjerne kontakt.
+        </p>
+        <a href="contact.html" class="text-link">
+            Kontakt <span>↗</span>
+        </a>
     </section>
 
 </main>
 
-
 <footer class="site-footer">
-    <p>© 2026 Jan Roger Øren</p>
+    <span>© 2026 [Navn]</span>
+    <a href="contact.html">Ta kontakt ↗</a>
 </footer>
-
 
 </body>
 </html>
