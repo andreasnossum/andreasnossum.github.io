@@ -82,7 +82,7 @@ h2 {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
     gap: 60px;
-    align-items: center;
+    align-items: stretch;
 }
 
 .home-text h1 {
@@ -100,13 +100,15 @@ h2 {
 }
 
 .profile-image {
-    max-width: 350px;
+    width: 100%;
+    max-width: 320px;
     justify-self: end;
 }
 
 .profile-image img {
+    display: block;
     width: 100%;
-    aspect-ratio: 4 / 5;
+    height: 100%;
     object-fit: cover;
 }
 
@@ -271,6 +273,11 @@ footer {
     footer {
         padding: 25px 22px;
     }
+
+   .profile-image img {
+       height: auto;
+       aspect-ratio: 4 / 5;
+   }
 }
 
 
