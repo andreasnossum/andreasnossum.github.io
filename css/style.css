@@ -272,7 +272,7 @@ footer {
 .home-concert {
     position: relative;
     width: 100vw;
-    height: clamp(350px, 65vw, 750px);
+    height: clamp(200px, 65vw, 600px);
 
     /* Full browser width */
     margin-left: calc(50% - 50vw);
