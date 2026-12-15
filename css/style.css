@@ -99,6 +99,11 @@ h2 {
     font-size: 20px;
 }
 
+.profile-image {
+    max-width: 350px;
+    justify-self: end;
+}
+
 .profile-image img {
     width: 100%;
     aspect-ratio: 4 / 5;
