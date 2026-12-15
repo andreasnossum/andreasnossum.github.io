@@ -4,15 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Musikk | [Navn]</title>
+    <title>Musikk | [FULLT NAVN]</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header>
-    <a href="index.html" class="logo">[Navn]</a>
-
-    <nav>
+<header class="site-header">
+    <nav class="main-nav">
         <a href="index.html">Hjem</a>
         <a href="music.html" class="active">Musikk</a>
         <a href="contact.html">Kontakt</a>
@@ -20,50 +18,59 @@
 </header>
 
 <main>
-    <section class="intro">
+
+    <section class="page-heading">
         <h1>Musikk</h1>
         <p>
-            Komposisjoner, innspillinger og andre musikalske arbeider.
+            Et utvalg av komposisjoner, innspillinger
+            og andre musikalske arbeider.
         </p>
     </section>
 
-    <section class="archive">
+    <section class="music-list">
 
-        <article>
-            <div>
+        <article class="music-item">
+            <div class="music-info">
                 <h2>[Tittel på musikkverk]</h2>
-                <p>Komposisjon · 2025</p>
-                <p class="description">Kort beskrivelse av verket.</p>
+                <p class="music-meta">Komposisjon · 2025</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
             </div>
             <a href="https://www.youtube.com/" target="_blank"
-               rel="noopener noreferrer">Lytt ↗</a>
+               rel="noopener noreferrer" class="music-link">Lytt ↗</a>
         </article>
 
-        <article>
-            <div>
+        <article class="music-item">
+            <div class="music-info">
                 <h2>[Tittel på musikkverk]</h2>
-                <p>Innspilling · 2024</p>
-                <p class="description">Kort beskrivelse av verket.</p>
+                <p class="music-meta">Innspilling · 2024</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
             </div>
             <a href="https://www.youtube.com/" target="_blank"
-               rel="noopener noreferrer">Lytt ↗</a>
+               rel="noopener noreferrer" class="music-link">Lytt ↗</a>
         </article>
 
-        <article>
-            <div>
+        <article class="music-item">
+            <div class="music-info">
                 <h2>[Tittel på musikkverk]</h2>
-                <p>Komposisjon · 2023</p>
-                <p class="description">Kort beskrivelse av verket.</p>
+                <p class="music-meta">Komposisjon · 2023</p>
+                <p class="music-description">
+                    En kort beskrivelse av verket eller innspillingen.
+                </p>
             </div>
             <a href="https://www.youtube.com/" target="_blank"
-               rel="noopener noreferrer">Lytt ↗</a>
+               rel="noopener noreferrer" class="music-link">Lytt ↗</a>
         </article>
 
     </section>
+
 </main>
 
-<footer>
-    © 2026 [Navn]
+<footer class="site-footer">
+    <p>© 2026 [FULLT NAVN]</p>
 </footer>
 
 </body>
