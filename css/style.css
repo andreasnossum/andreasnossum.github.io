@@ -309,3 +309,12 @@ footer {
     );
 }
 
+/* HOMEPAGE – IMAGE AS THE FINAL ELEMENT */
+.home-page main {
+    margin-bottom: 0;
+}
+
+.home-page footer {
+    display: none;
+}
+
