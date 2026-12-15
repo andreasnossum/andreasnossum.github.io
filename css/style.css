@@ -153,10 +153,6 @@ h2 {
    NESTED SONGS
 ======================================== */
 
-/* ========================================
-   NESTED SONGS
-======================================== */
-
 ul.music-subitems {
     margin: 0 0 0 35px;
     padding-left: 20px;
@@ -169,20 +165,18 @@ ul.music-subitems li {
 }
 
 ul.music-subitems li h3 {
-    font-size: 28px;
-    font-weight: normal;
-    line-height: 1.3;
+    font: inherit;
     margin: 0 0 5px;
 }
 
 ul.music-subitems li p.music-meta {
-    font-size: 18px;
+    font: inherit;
     color: #666;
     margin: 0 0 12px;
 }
 
 ul.music-subitems li p.music-description {
-    font-size: 18px;
+    font: inherit;
     line-height: 1.6;
     margin: 0 0 15px;
 }
