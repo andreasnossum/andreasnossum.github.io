@@ -263,3 +263,46 @@ footer {
         padding: 25px 22px;
     }
 }
+
+
+/* =================================
+   CONCERT IMAGE – HOMEPAGE
+================================= */
+
+.home-concert {
+    position: relative;
+    width: 100vw;
+    height: clamp(350px, 65vw, 750px);
+
+    /* Full browser width */
+    margin-left: calc(50% - 50vw);
+
+    overflow: hidden;
+}
+
+.home-concert img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 45%;
+
+    /* Smooth fade into the page background */
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.15) 8%,
+        black 25%,
+        black 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.15) 8%,
+        black 25%,
+        black 100%
+    );
+}
+
