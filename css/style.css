@@ -221,11 +221,12 @@ footer {
     }
 
     nav {
-        gap: 22px;
+    gap: 12px;
     }
 
     nav a {
-        font-size: 18px;
+        font-size: 19px;
+        padding: 10px 12px;
     }
 
     main {
