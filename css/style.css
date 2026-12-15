@@ -120,19 +120,22 @@ h2 {
     min-width: 0;
 }
 
-.music-item h2 {
+/* Concert / main work titles */
+.music-item > .music-info > h2 {
     font-size: 28px;
     font-weight: normal;
     line-height: 1.3;
     margin: 0 0 5px;
 }
 
+/* Metadata shared by concerts and songs */
 .music-meta {
     font-size: 18px;
     color: #666;
     margin: 0 0 12px;
 }
 
+/* Descriptions shared by concerts and songs */
 .music-description {
     font-size: 18px;
     line-height: 1.6;
@@ -153,23 +156,27 @@ h2 {
    NESTED SONGS
 ======================================== */
 
-ul.music-subitems {
-    margin-left: 35px;
+/* Bullet points and indentation */
+.music-subitems {
+    margin: 0 0 0 35px;
     padding-left: 20px;
     list-style: disc;
 }
 
-ul.music-subitems li {
-    margin-bottom: 16px;
+/* Space between individual songs */
+.music-subitems li {
+    margin-bottom: 18px;
     padding-left: 5px;
 }
 
-ul.music-subitems li h2 {
-    font-size: 26px;
+/* Song titles: CHANGE THIS VALUE */
+.music-subitems li h2 {
+    font-size: 20px;
     font-weight: normal;
     line-height: 1.3;
     margin: 0 0 5px;
 }
+
 /* ========================================
    CONTACT PAGE
 ======================================== */
@@ -244,7 +251,7 @@ footer {
         gap: 15px;
     }
 
-    .music-item h2 {
+    .music-item > .music-info > h2 {
         font-size: 24px;
     }
 
